@@ -8,9 +8,6 @@ keywords:
   - 微信支付智慧商圈
   - openid
   - CRM
-tags:
-  - 商圈积分
-  - 支付即积分
 categories:
   - 技术实践
 ---
