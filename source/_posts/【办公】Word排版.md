@@ -1,8 +1,8 @@
 ---
-title: '【Office】Word排版'
+title: '【办公】Word排版'
 date: 2019-04-10 02:09:00
 categories:
-  - Office
+  - 办公
 ------
 
 文档排版的步骤：
@@ -35,35 +35,35 @@ step3、最后在"多级列表"里设置各级标题编号
 
 ## 1.正文的段落样式
 
-![](/images/Office/Word排版_007.png)
+![](/images/办公/Word排版_007.png)
 
 ## 2.标题的段落样式
 
-![](/images/Office/Word排版_008.png)
+![](/images/办公/Word排版_008.png)
 
 ## 3.标题编号间的级联
 
-![](/images/Office/Word排版_001.png)
+![](/images/办公/Word排版_001.png)
 
 在设置标题之间级联时一定要注意编号的父子关系，各级标题编号最后一位编号之前的'.'符号之前即为其父标题。以此类推找到其各级祖先编号
 
-![](/images/Office/Word排版_004.png)
+![](/images/办公/Word排版_004.png)
 
 ①编号级联时，各级编号数字都要是自动的灰色底纹
 
-![](/images/Office/Word排版_005.png)
+![](/images/办公/Word排版_005.png)
 
-![](/images/Office/Word排版_003.png)
+![](/images/办公/Word排版_003.png)
 
 ②若要求某级标题编号不与上级级联，则不勾选下图所示的选项
 
-![](/images/Office/Word排版_009.png)
+![](/images/办公/Word排版_009.png)
 
 ③若修改后编号的级联未生效，则需点击如下位置即可：
 
-![](/images/Office/Word排版_006.png)
+![](/images/办公/Word排版_006.png)
 
-![](/images/Office/Word排版_002.png)
+![](/images/办公/Word排版_002.png)
 
 【注意】⑴解决标题行回车后下文继续为标题的问题
 
